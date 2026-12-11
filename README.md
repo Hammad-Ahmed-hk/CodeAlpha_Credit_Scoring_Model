@@ -18,7 +18,7 @@ Predict whether a loan applicant is a **Good** or **Bad** credit risk using past
 ```
 CodeAlpha_Credit_Scoring_Model/
 │
-├── credit_scoring_model_FIXED.ipynb   # Main notebook (full pipeline)
+├── credit_scoring_model.ipynb   # Main notebook (full pipeline)
 ├── german_credit_data.csv             # Dataset (with Risk column)
 ├── requirements.txt
 ├── outputs/                           # Auto-generated charts
@@ -111,7 +111,7 @@ pip install -r requirements.txt
 
 3. Open the notebook:
 ```bash
-jupyter notebook credit_scoring_model_FIXED.ipynb
+jupyter notebook credit_scoring_model.ipynb
 ```
 
 4. Run all cells top to bottom.
